@@ -5036,9 +5036,9 @@
       "booking": "La tua prenotazione",
       "supplierTerms": "Termini e condizioni del fornitore",
       "cta": "Conferma e paga ${amount}",
-      "taxesHotel": "Le tasse sono oneri di recupero fiscale versati ai fornitori (ad es. hotel); per i dettagli, consulta i nostri Termini di utilizzo. Le commissioni di servizio sono trattenute come compenso per la gestione della tua prenotazione e possono includere costi applicati dai fornitori.",
-      "taxesCar": "Le tasse sono oneri di recupero fiscale che versiamo ai fornitori di viaggio (ad es. società di autonoleggio) e/o che versiamo direttamente. I costi possono includere addebiti aggiuntivi applicati dai fornitori di viaggio.",
-      "poweredBy": "Con la tecnologia di",
+      "taxesHotel": "Le tasse sono importi per il recupero d'imposta pagati ai fornitori (ad esempio, hotel); per dettagli consulta i termini e condizioni d'uso. I costi del servizio sono trattenuti come compensazione per la gestione della tua prenotazione e potrebbero includere supplementi addebitati dai fornitori.",
+      "taxesCar": "Le tasse sono oneri di recupero fiscale che paghiamo ai fornitori di viaggi (ad es. società di noleggio auto) e/o che versiamo noi. I supplementi possono includere costi aggiuntivi applicati dai fornitori di viaggi.",
+      "poweredBy": "Powered by",
       "expediaLogoAlt": "Expedia",
       "errors": {
         "priceChanged": "Alcuni prezzi sono cambiati da quando hai iniziato. Controlla i totali aggiornati.",

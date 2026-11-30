@@ -5036,9 +5036,9 @@
       "booking": "Deine Buchung",
       "supplierTerms": "AGB der Anbieter",
       "cta": "Bestätigen & ${amount} zahlen",
-      "taxesHotel": "Die Steuern sind Steuererstattungsbeträge, die an Anbieter (z. B. Hotels) gezahlt werden. Details findest du in unseren Nutzungsbedingungen. Servicegebühren behalten wir als Vergütung für die Abwicklung deiner Buchung ein; sie können Gebühren der Anbieter enthalten.",
-      "taxesCar": "Steuern sind Steuererstattungsbeträge, die wir an Reiseanbieter (z. B. Autovermietungen) zahlen und/oder selbst abführen. Gebühren können zusätzliche Kosten der Reiseanbieter enthalten.",
-      "poweredBy": "Bereitgestellt von",
+      "taxesHotel": "Bei den Steuern handelt es sich um gesetzliche Abgaben an Anbieter (z. B. Hotels). Mehr Details sind in unseren Nutzungsbedingungen zu finden. Die Servicegebühren werden für die Durchführung der Buchung einbehalten und können Gebühren der Anbieter enthalten.",
+      "taxesCar": "Steuern sind Steuerrückerstattungsgebühren, die wir an Reiseanbieter (z. B. Autovermietungen) zahlen und/oder die von uns abgeführt werden. Gebühren können zusätzliche Entgelte umfassen, die von den Reiseanbietern erhoben werden.",
+      "poweredBy": "Powered by",
       "expediaLogoAlt": "Expedia",
       "errors": {
         "priceChanged": "Einige Preise haben sich geändert, seit du angefangen hast. Bitte prüf die neuen Summen.",

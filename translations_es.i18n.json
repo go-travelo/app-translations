@@ -5036,8 +5036,8 @@
       "booking": "Tu reserva",
       "supplierTerms": "Términos y condiciones del proveedor",
       "cta": "Confirmar y pagar ${amount}",
-      "taxesHotel": "Los impuestos son cargos de recuperación de impuestos que se pagan a los proveedores (p. ej., hoteles); para más detalles, consulta nuestras Condiciones de uso. Las tarifas de servicio se retienen como compensación por gestionar tu reserva y pueden incluir cargos de los proveedores.",
-      "taxesCar": "Los impuestos son cargos de recuperación de impuestos que pagamos a los proveedores de viaje (p. ej., empresas de alquiler de coches) o que liquidamos nosotros. Las tarifas pueden incluir cargos adicionales de los proveedores de viaje.",
+      "taxesHotel": "Los impuestos son tasas de recuperación de impuestos que se pagan a los proveedores (por ejemplo, hoteles). Para obtener más información, consulta nuestras condiciones de uso. Las tasas de servicio se retienen como compensación por la gestión de tu reserva y pueden incluir las tasas cobradas por los proveedores.",
+      "taxesCar": "Los impuestos son cargos de recuperación de impuestos que pagamos a los proveedores de viajes (p. ej., empresas de alquiler de coches) y/o que liquidamos nosotros. Las tasas pueden incluir cargos adicionales impuestos por los proveedores de viajes.",
       "poweredBy": "Con la tecnología de",
       "expediaLogoAlt": "Expedia",
       "errors": {
