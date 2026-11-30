@@ -3353,7 +3353,7 @@
     "video_copied": "تم نسخ معرف الفيديو: ${videoId} بنجاح"
   },
   "checkout": {
-    "title": "Checkout",
+    "title": "الدفع",
     "method": {
       "title": "كيف تريد الحجز؟",
       "subtitle": "ادفع الآن ونتولى نحن الحجوزات، أو احصل على مساعدة مستشار سفر.",
@@ -3364,29 +3364,29 @@
       "rail": "المستشار"
     },
     "details": {
-      "title": "What are we booking?",
-      "subtitle": "Pick the items you'd like to pay for now.",
-      "travelerDetails": "Traveler details",
-      "phone": "Phone number",
-      "travelDocument": "Travel document / ID",
-      "perPerson": "per person",
-      "addTravelDoc": "Add travel document",
-      "continueToPay": "Continue"
+      "title": "ماذا سنحجز؟",
+      "subtitle": "اختر ما تريد دفعه الآن.",
+      "travelerDetails": "بيانات المسافرين",
+      "phone": "رقم الهاتف",
+      "travelDocument": "وثيقة السفر / الهوية",
+      "perPerson": "للشخص",
+      "addTravelDoc": "إضافة وثيقة سفر",
+      "continueToPay": "متابعة"
     },
     "confirm": {
-      "title": "Review & pay",
-      "subtitle": "Check the details before paying.",
-      "pay": "Pay ${amount}",
-      "payNow": "Pay now",
+      "title": "المراجعة والدفع",
+      "subtitle": "راجع البيانات قبل الدفع.",
+      "pay": "ادفع ${amount}",
+      "payNow": "ادفع الآن",
       "secureTitle": "دفع آمن",
       "poweredByStripe": "مدعوم من Stripe · تشفير SSL",
       "noSelection": "لم تختر شيئًا بعد. ارجع واختر ما تريد حجزه."
     },
     "totals": {
-      "total": "Total",
-      "alreadyPaid": "Already paid",
-      "toPayNow": "To pay now",
-      "paidEarlier": "Paid earlier: ${amount}"
+      "total": "الإجمالي",
+      "alreadyPaid": "مدفوع مسبقًا",
+      "toPayNow": "المطلوب دفعه الآن",
+      "paidEarlier": "دُفع سابقًا: ${amount}"
     },
     "bookingStatus": {
       "booked": "تم الحجز",
@@ -3397,26 +3397,26 @@
       "alreadyBookedNotice": "بعض العناصر في سلتك محجوزة بالفعل، وتمت إزالتها من الإجمالي."
     },
     "categories": {
-      "accommodation": "Stays",
-      "flight": "Flights",
-      "transfer": "Transfers",
-      "activity": "Activities",
-      "carRental": "Car rental"
+      "accommodation": "أماكن الإقامة",
+      "flight": "الرحلات الجوية",
+      "transfer": "التوصيلات",
+      "activity": "الأنشطة",
+      "carRental": "تأجير السيارات"
     },
     "success": {
-      "title": "Payment confirmed",
-      "subtitle": "We've got it from here — your bookings are being arranged.",
-      "amountPaid": "Amount paid",
-      "tripTotal": "Trip total",
-      "remaining": "Remaining",
-      "done": "Done",
+      "title": "تم تأكيد الدفع",
+      "subtitle": "نتولى الأمر من هنا: نرتب حجوزاتك الآن.",
+      "amountPaid": "المبلغ المدفوع",
+      "tripTotal": "إجمالي الرحلة",
+      "remaining": "المتبقي",
+      "done": "تم",
       "backToTrip": "العودة إلى رحلتي"
     },
     "errors": {
-      "paymentFailed": "Payment failed. Please try again.",
-      "nothingToPay": "Everything's already paid for.",
-      "notAvailable": "Checkout isn't available right now.",
-      "quoteExpired": "Some prices have expired. Refreshing…"
+      "paymentFailed": "تعذّر الدفع. حاول مرة أخرى.",
+      "nothingToPay": "كل شيء مدفوع بالفعل.",
+      "notAvailable": "الدفع غير متاح الآن.",
+      "quoteExpired": "انتهت صلاحية بعض الأسعار. جارٍ التحديث…"
     },
     "online": {
       "title": "الدفع عبر الإنترنت",
@@ -5295,6 +5295,291 @@
     "today": "إطلالة اليوم",
     "all": "كل الخلفيات",
     "credit": "صورة بعدسة ${photographer} على Unsplash"
+  },
+  "directBooking": {
+    "review": {
+      "checking": "جارٍ التحقق من التوفر…",
+      "confirmed": "متاح · السعر مؤكد",
+      "priceUp": "ارتفع السعر بمقدار ${amount}",
+      "priceDown": "انخفض السعر بمقدار ${amount}",
+      "unavailable": "لم يعد متاحًا",
+      "noRoomsLeft": "لا توجد غرف متبقية",
+      "categoryTrains": "القطارات",
+      "categoryOther": "أخرى",
+      "checkFailed": "تعذّر التحقق الآن",
+      "change": "تغيير",
+      "detailsA11y": "تفاصيل الحجز",
+      "alreadyBooked": "محجوز بالفعل",
+      "notBookable": "لا يمكن حجزه عبر Layla",
+      "bookOnPartnerSite": "احجز على موقع الشريك",
+      "bookOnWeb": "احجز عبر الويب",
+      "waiting": "جارٍ التحقق من الأسعار والتوفر مباشرةً…",
+      "unavailableNotice": "ألغِ تحديد ما لم يعد متاحًا أو استبدله للمتابعة",
+      "checkFailedNotice": "تعذّر علينا التحقق من بعض العناصر لدى المزوّد. حاول مرة أخرى أو ألغِ تحديدها للمتابعة",
+      "loadFailedRetry": "تعذّر علينا تحميل عناصر رحلتك. تحقق من اتصالك وحاول مرة أخرى.",
+      "retry": "حاول مرة أخرى",
+      "total": "الإجمالي",
+      "todayAndAtProperty": "${today} اليوم + ${atProperty} في مكان الإقامة"
+    },
+    "info": {
+      "title": "تفاصيل الحجز",
+      "address": "العنوان",
+      "stay": "الإقامة",
+      "room": "الغرفة",
+      "guests": "الضيوف",
+      "price": "السعر",
+      "perNight": "${amount} لليلة",
+      "perNightTaxes": "${amount} لليلة، شامل الضرائب",
+      "payAtSpot": "الدفع في الموقع",
+      "payAtSpotHotel": "الدفع في الفندق",
+      "payAtSpotCar": "الدفع عند المكتب",
+      "payAtSpotActivity": "الدفع في مكان النشاط",
+      "payAtSpotNote": "غير مشمول في الإجمالي. تدفعه في الموقع.",
+      "freeCancellation": "إلغاء مجاني",
+      "freeCancellationUntil": "إلغاء مجاني حتى ${date}",
+      "refundWithFee": "استرداد مقابل رسوم",
+      "nonRefundable": "غير قابل للاسترداد",
+      "detailsAndTerms": "التفاصيل والشروط",
+      "providedBy": "مقدَّم من ${name}",
+      "base": "السعر",
+      "taxesAndFees": "الضرائب والرسوم",
+      "sectionOther": "مزيد من المعلومات",
+      "fees": {
+        "mandatoryFee": "رسوم إلزامية",
+        "resortFee": "رسوم المنتجع",
+        "mandatoryTax": "ضريبة إلزامية",
+        "cityTax": "ضريبة المدينة",
+        "touristTax": "ضريبة السياحة",
+        "counter": "الإيجار، عند الاستلام",
+        "venue": "تُدفع في المكان",
+        "other": "رسوم"
+      },
+      "sections": {
+        "checkinInstructions": "تعليمات تسجيل الوصول",
+        "finePrint": "الشروط التفصيلية",
+        "knowBeforeYouGo": "معلومات قبل السفر",
+        "rentalRules": "قواعد الإيجار"
+      }
+    },
+    "details": {
+      "title": "المسافرون",
+      "travellerLead": "المسافر ${n} · جهة الاتصال الرئيسية",
+      "traveller": "المسافر ${n}",
+      "neededBy": "لـ ${items}",
+      "missingCount": {
+        "zero": "لا توجد بيانات ناقصة",
+        "one": "ينقص بيان واحد",
+        "two": "ينقص بيانان",
+        "few": "تنقص ${n} بيانات",
+        "many": "ينقص ${n} بيانًا",
+        "other": "تنقص ${n} بيانات"
+      },
+      "complete": "مكتمل · تعديل",
+      "edit": "تعديل",
+      "airlineNameHint": "أدخل اسم كل مسافر على متن الطائرة كما هو في جواز سفره تمامًا.",
+      "checking": "نتحقق مما تحتاجه رحلتك…",
+      "checkFailed": "تعذّر علينا التحقق من البيانات التي تحتاجها حجوزاتك. تحقق من اتصالك وحاول مرة أخرى.",
+      "retry": "حاول مرة أخرى",
+      "email": "البريد الإلكتروني",
+      "day": "اليوم",
+      "month": "الشهر",
+      "year": "السنة",
+      "needsMoreTravellers": "يحتاج ${item} إلى مسافرين أكثر مما في هذه الرحلة.",
+      "needsDetailsElsewhere": "يحتاج ${item} إلى بيانات لا يمكننا جمعها هنا. احجزه على layla.ai أو ألغِ تحديده.",
+      "driver": "السائق الرئيسي للسيارة المستأجرة",
+      "driverFor": "سائق ${car}",
+      "questionsTitle": "أسئلة الحجز",
+      "questionRequired": "يحتاج المزوّد إلى هذه الإجابة.",
+      "questionUnlabelled": "إجابتك",
+      "gapsNotice": {
+        "zero": "لا توجد بيانات ناقصة",
+        "one": "لا يزال ينقص بيان واحد",
+        "two": "لا يزال ينقص بيانان",
+        "few": "لا تزال تنقص ${n} بيانات",
+        "many": "لا يزال ينقص ${n} بيانًا",
+        "other": "لا تزال تنقص ${n} بيانات"
+      },
+      "blocked": "لا يمكننا المتابعة بعد. ارجع إلى المراجعة وتحقق من رحلتك.",
+      "unavailableBack": "هناك ما لم يعد متاحًا. ارجع إلى المراجعة لإلغاء تحديده أو استبداله.",
+      "required": {
+        "title": "اختر اللقب. شركة الطيران تحتاجه.",
+        "gender": "اختر الجنس. شركة الطيران تحتاجه.",
+        "givenName": "أضف الاسم الأول.",
+        "middleName": "أضف الأسماء الوسطى.",
+        "familyName": "أضف اسم العائلة.",
+        "email": "أضف عنوان بريد إلكتروني.",
+        "phone": "أضف رقم هاتف مع رمز الدولة.",
+        "dateOfBirth": "أضف تاريخ الميلاد.",
+        "nationality": "أضف الجنسية.",
+        "passport": "أضف رقم جواز السفر وبلد الإصدار وتاريخ الانتهاء.",
+        "passportNumber": "أضف رقم جواز السفر.",
+        "passportCountry": "أضف بلد إصدار جواز السفر.",
+        "passportExpiry": "أضف تاريخ انتهاء جواز السفر.",
+        "question": "يحتاج المزوّد إلى هذه الإجابة."
+      },
+      "invalid": {
+        "phone": "أضف رمز الدولة، مثل +971 50 123 4567.",
+        "phoneCountry": "لا يمكننا قبول أرقام هواتف من هذه الدولة. استخدم رقمًا من دولة أخرى.",
+        "email": "أدخل عنوان بريد إلكتروني صالحًا.",
+        "givenName": "استخدم الاسم الأول والأسماء الوسطى كما في جواز السفر: حرفان على الأقل، و20 حرفًا كحد أقصى معًا.",
+        "middleName": "استخدم الأسماء الوسطى كما في جواز السفر.",
+        "familyName": "استخدم اسم العائلة كاملًا كما في جواز السفر، لا الحرف الأول فقط: حرفان على الأقل، و20 حرفًا كحد أقصى.",
+        "dateOfBirth": "أدخل تاريخ ميلاد صالحًا.",
+        "nationality": "أدخل رمز الجنسية المكوّن من حرفين.",
+        "passportNumber": "أدخل الرقم كما هو مطبوع في جواز السفر.",
+        "passportCountry": "أدخل رمز بلد الإصدار المكوّن من حرفين.",
+        "passportExpiry": "أدخل تاريخ انتهاء صالحًا لجواز السفر.",
+        "title": "اختر اللقب.",
+        "gender": "اختر الجنس.",
+        "passport": "تحقق من رقم جواز السفر وبلد الإصدار وتاريخ الانتهاء."
+      },
+      "ageMismatch": "سُعّرت هذه الرحلة لشخص عمره ${expected} سنة، لكن بتاريخ الميلاد هذا سيكون عمره ${age} في آخر رحلة. تحقق من التاريخ، أو حدّث المسافرين في رحلتك لنبحث عن الرحلة من جديد."
+    },
+    "pay": {
+      "title": "بيانات الدفع",
+      "holdNote": "سنحجز مؤقتًا ما يصل إلى ${amount} على بطاقتك ولن نخصم إلا ما نحجزه. ويُحرَّر أي مبلغ لا نستخدمه تلقائيًا.",
+      "agree": "بالدفع توافق على ${terms} و${privacy} لدى Layla، وعلى شروط كل مزوّد.",
+      "termsLink": "الشروط",
+      "privacyLink": "سياسة الخصوصية",
+      "booking": "حجزك",
+      "supplierTerms": "الشروط والأحكام لدى المزوّد",
+      "cta": "تأكيد ودفع ${amount}",
+      "taxesHotel": "الضرائب هي رسوم استعادة الضرائب المدفوعة لمزودي الخدمة (على سبيل المثال، الفنادق). لمزيد من التفاصيل، برجاء الاطّلاع على شروط الاستخدام الخاصة بنا. تُحصَّل رسوم الخدمة كتعويض عن إدارة حجزك، وقد تتضمّن رسومًا صادرة عن مزودي الخدمة.",
+      "taxesCar": "الضرائب هي رسوم استرداد ضريبي ندفعها لمزودي خدمات السفر (مثل شركات تأجير السيارات) و/أو نؤديها نحن. وقد تشمل الرسوم مبالغ إضافية يفرضها مزودو خدمات السفر.",
+      "poweredBy": "مدعوم من",
+      "expediaLogoAlt": "Expedia",
+      "errors": {
+        "priceChanged": "تغيّرت بعض الأسعار منذ أن بدأت. راجع الإجماليات المحدّثة.",
+        "unavailable": "بعض العناصر لم تعد متاحة. راجعها قبل الدفع.",
+        "missingDetails": "لا تزال بعض بيانات المسافرين ناقصة.",
+        "generic": "حدث خطأ ما. حاول مرة أخرى.",
+        "payment": "تعذّر تأكيد دفعتك. حاول مرة أخرى.",
+        "signIn": "سجّل الدخول للدفع. تبقى رحلتك والبيانات التي أدخلتها كما هي."
+      }
+    },
+    "progress": {
+      "title": "نحجز رحلتك",
+      "status": {
+        "authorising": "نؤكد دفعتك…",
+        "booking": "نحجز رحلتك…",
+        "awaiting_user": "نحتاج إلى قرار سريع منك",
+        "capturing": "نُنهي دفعتك…",
+        "completed": "تم حجز رحلتك",
+        "partially_completed": "تم حجز رحلتك، باستثناء العناصر المحددة أدناه. لن تُخصم قيمتها",
+        "failed": "تعذّر علينا حجز رحلتك. أُلغي الحجز المؤقت على بطاقتك",
+        "needs_manual_resolution": "يحتاج فريقنا إلى إكمال حجزك",
+        "abandoned": "لم يكتمل الدفع"
+      },
+      "eyebrow": {
+        "progress": "التقدم",
+        "payment": "الدفع",
+        "items": "حجوزاتك"
+      },
+      "doneOf": "اكتمل ${done} من ${total}",
+      "closeable": "يمكنك إغلاق هذه الصفحة. سنراسلك بالبريد الإلكتروني عند تأكيد كل شيء.",
+      "paymentAuthorised": "تم تفويض الدفع",
+      "held": "حُجز مبلغ ${amount} مؤقتًا على بطاقتك أثناء الحجز.",
+      "charged": "خُصم ${charged} · حُرّر ${released}",
+      "itemStatus": {
+        "pending": "قيد الانتظار",
+        "held": "محجوز مؤقتًا",
+        "booking_started": "جارٍ الحجز…",
+        "booked": "تم الحجز",
+        "awaiting_user": "يحتاج إلى قرارك",
+        "failed": "لم يُحجز",
+        "cancelled": "أُلغي"
+      },
+      "reference": "المرجع ${ref}",
+      "payAtProperty": "${amount} تدفعه في مكان الإقامة أو عند مكتب التأجير",
+      "notCharged": "لم يُخصم: حُرّر من الحجز المؤقت على بطاقتك.",
+      "failure": {
+        "soldOut": "نفد ${title} أثناء الحجز، لذا توقفنا وألغينا كل ما عداه.",
+        "declined": "ألغيت عندما ارتفع سعر ${title}، لذا ألغينا كل ما عداه.",
+        "decisionTimeout": "لم يصلنا ردك بشأن السعر الجديد لـ ${title}، لذا ألغينا كل ما عداه.",
+        "customerData": "لم تقبل شركة الطيران أو المزوّد بيانات المسافرين لـ ${title}، لذا توقفنا وتراجعنا عن بقية حجزك. تحقق من بيانات المسافرين وحاول مرة أخرى."
+      },
+      "needsTeam": {
+        "title": "تعذّر علينا إكمال أحد حجوزاتك تلقائيًا",
+        "body": "حدث خطأ لدى أحد المزوّدين، ولم نتمكن من تأكيد ذلك الحجز أو التراجع عنه بأنفسنا. سيتولى فريقنا الأمر. ولن يُخصم أي مبلغ إضافي من بطاقتك حتى ذلك الحين."
+      },
+      "seeDetails": "عرض تفاصيل الحجز",
+      "seeBookings": "عرض حجوزاتي",
+      "loadFailed": "تعذّر علينا تحميل تقدم حجزك.",
+      "retry": "حاول مرة أخرى"
+    },
+    "decision": {
+      "title": "ارتفع سعر ${title}",
+      "deadline": "لديك حتى ${date} لتقرر.",
+      "wasNow": "كان ${before} وأصبح الآن ${after}.",
+      "accept": "قبول السعر الجديد",
+      "cancel": "إلغاء الحجز",
+      "cancelNote": "الإلغاء يتراجع عن كل ما حُجز بالفعل لهذه الرحلة ويُلغي الحجز المؤقت على بطاقتك، باستثناء ما يرفض المزوّد إلغاءه."
+    },
+    "topUp": {
+      "title": "وافق على السعر الجديد",
+      "body": "الإجمالي الجديد يزيد بمقدار ${amount} على المبلغ المحجوز مؤقتًا على بطاقتك. أكّد حجزًا مؤقتًا إضافيًا بهذا المبلغ. ولن تدفع إلا مقابل ما نحجزه.",
+      "hold": "احجز ${amount} مؤقتًا",
+      "notNow": "ليس الآن"
+    },
+    "itemDetail": {
+      "stale": "تعذّر علينا تحميل أحدث التفاصيل، وهذا ما لدينا.",
+      "notFound": "لم نعثر على هذا الحجز.",
+      "back": "العودة إلى حجز رحلتك",
+      "title": "تفاصيل الحجز",
+      "confirmationNumber": "رقم التأكيد",
+      "bookingReference": "مرجع الحجز",
+      "copy": "نسخ ${value}",
+      "stay": "إقامتك",
+      "checkIn": "تسجيل الوصول",
+      "checkOut": "تسجيل المغادرة",
+      "guest": "الضيف",
+      "rental": "سيارتك المستأجرة",
+      "pickUp": "الاستلام",
+      "dropOff": "التسليم",
+      "driver": "السائق",
+      "activity": "نشاطك",
+      "when": "الموعد",
+      "meetingPoint": "نقطة التجمع",
+      "tickets": "التذاكر",
+      "voucher": "فتح القسيمة",
+      "flights": "رحلاتك الجوية",
+      "passengers": "المسافرون",
+      "transfer": "توصيلتك",
+      "ticket": "فتح التذكرة"
+    },
+    "bookingsTab": {
+      "status": {
+        "authorising": "جارٍ تأكيد الدفع",
+        "booking": "الحجز جارٍ",
+        "awaiting_user": "يحتاج إلى قرارك",
+        "capturing": "جارٍ الإنهاء",
+        "completed": "تم الحجز",
+        "partially_completed": "حُجز جزئيًا",
+        "failed": "لم يُحجز",
+        "needs_manual_resolution": "لدى فريقنا",
+        "abandoned": "لم يكتمل"
+      },
+      "countBooked": "محجوز: $n",
+      "countInProgress": "قيد التنفيذ: $n",
+      "countNeedsDecision": "بانتظار قرارك: $n",
+      "countNotBooked": "غير محجوز: $n"
+    },
+    "cancelItem": {
+      "button": "إلغاء هذا الحجز",
+      "title": "إلغاء ${title}؟",
+      "body": "سيُعاد إليك ${amount} على بطاقتك.",
+      "changed": "أصبح المبلغ المسترد ${amount}. هل ما زلت تريد الإلغاء؟",
+      "keep": "الإبقاء على الحجز",
+      "confirm": "نعم، إلغاء",
+      "nonRefundable": "لا يمكن استرداد قيمة هذا الحجز.",
+      "contactUs": "لإلغاء هذا الحجز، تواصل معنا.",
+      "refunded": "أُلغي · استُرد ${amount}",
+      "refundPending": "أُلغي · الاسترداد في الطريق",
+      "refundFailed": "أُلغي · تعذّر علينا الاسترداد تلقائيًا. سيتواصل معك فريقنا.",
+      "inProgress": "الإلغاء جارٍ. تحقق مرة أخرى بعد دقيقة.",
+      "refused": "تعذّر علينا إلغاء هذا الحجز. حاول مرة أخرى أو تواصل معنا.",
+      "failed": "تعذّر علينا الوصول إلى Layla لإلغاء هذا الحجز. تحقق من اتصالك وحاول مرة أخرى."
+    }
   },
   "payment_methods": {
     "title": "طرق الدفع",

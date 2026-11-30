@@ -3235,7 +3235,7 @@
     "video_copied": "מזהה הסרטון: ${videoId} הועתק בהצלחה"
   },
   "checkout": {
-    "title": "Checkout",
+    "title": "תשלום",
     "method": {
       "title": "איך תרצה להזמין?",
       "subtitle": "לשלם עכשיו ואנחנו נטפל בהזמנות, או לקבל עזרה מיועץ טיולים.",
@@ -3246,29 +3246,29 @@
       "rail": "יועץ"
     },
     "details": {
-      "title": "What are we booking?",
-      "subtitle": "Pick the items you'd like to pay for now.",
-      "travelerDetails": "Traveler details",
-      "phone": "Phone number",
-      "travelDocument": "Travel document / ID",
-      "perPerson": "per person",
-      "addTravelDoc": "Add travel document",
-      "continueToPay": "Continue"
+      "title": "מה מזמינים?",
+      "subtitle": "בחרו מה לשלם עכשיו.",
+      "travelerDetails": "פרטי הנוסעים",
+      "phone": "מספר טלפון",
+      "travelDocument": "מסמך נסיעה / תעודה מזהה",
+      "perPerson": "לאדם",
+      "addTravelDoc": "הוספת מסמך נסיעה",
+      "continueToPay": "המשך"
     },
     "confirm": {
-      "title": "Review & pay",
-      "subtitle": "Check the details before paying.",
-      "pay": "Pay ${amount}",
-      "payNow": "Pay now",
+      "title": "בדיקה ותשלום",
+      "subtitle": "בדקו את הפרטים לפני התשלום.",
+      "pay": "תשלום ${amount}",
+      "payNow": "לתשלום עכשיו",
       "secureTitle": "תשלום מאובטח",
       "poweredByStripe": "מופעל על ידי Stripe · הצפנת SSL",
       "noSelection": "לא נבחר כלום – חזרו ובחרו מה להזמין."
     },
     "totals": {
-      "total": "Total",
-      "alreadyPaid": "Already paid",
-      "toPayNow": "To pay now",
-      "paidEarlier": "Paid earlier: ${amount}"
+      "total": "סה״כ",
+      "alreadyPaid": "כבר שולם",
+      "toPayNow": "לתשלום עכשיו",
+      "paidEarlier": "שולם קודם: ${amount}"
     },
     "bookingStatus": {
       "booked": "הוזמן",
@@ -3279,26 +3279,26 @@
       "alreadyBookedNotice": "חלק מהפריטים בסל שלך כבר הוזמנו והוסרו מהסכום הכולל."
     },
     "categories": {
-      "accommodation": "Stays",
-      "flight": "Flights",
-      "transfer": "Transfers",
-      "activity": "Activities",
-      "carRental": "Car rental"
+      "accommodation": "מקומות לינה",
+      "flight": "טיסות",
+      "transfer": "הסעות",
+      "activity": "פעילויות",
+      "carRental": "השכרת רכב"
     },
     "success": {
-      "title": "Payment confirmed",
-      "subtitle": "We've got it from here — your bookings are being arranged.",
-      "amountPaid": "Amount paid",
-      "tripTotal": "Trip total",
-      "remaining": "Remaining",
-      "done": "Done",
+      "title": "התשלום אושר",
+      "subtitle": "מכאן אנחנו ממשיכים: ההזמנות שלכם כבר בטיפול.",
+      "amountPaid": "הסכום ששולם",
+      "tripTotal": "סה״כ לטיול",
+      "remaining": "יתרה",
+      "done": "סיום",
       "backToTrip": "חזרה לטיול שלי"
     },
     "errors": {
-      "paymentFailed": "Payment failed. Please try again.",
-      "nothingToPay": "Everything's already paid for.",
-      "notAvailable": "Checkout isn't available right now.",
-      "quoteExpired": "Some prices have expired. Refreshing…"
+      "paymentFailed": "התשלום נכשל. נסו שוב.",
+      "nothingToPay": "הכול כבר שולם.",
+      "notAvailable": "התשלום לא זמין כרגע.",
+      "quoteExpired": "תוקף חלק מהמחירים פג. מרעננים…"
     },
     "online": {
       "title": "תשלום אונליין",
@@ -5084,6 +5084,287 @@
     "today": "הנוף של היום",
     "all": "כל הרקעים",
     "credit": "צילום: ${photographer} ב-Unsplash"
+  },
+  "directBooking": {
+    "review": {
+      "checking": "בודקים זמינות…",
+      "confirmed": "זמין · המחיר אושר",
+      "priceUp": "המחיר עלה ב-${amount}",
+      "priceDown": "המחיר ירד ב-${amount}",
+      "unavailable": "כבר לא זמין",
+      "noRoomsLeft": "לא נשארו חדרים",
+      "categoryTrains": "רכבות",
+      "categoryOther": "אחר",
+      "checkFailed": "לא ניתן לבדוק כרגע",
+      "change": "שינוי",
+      "detailsA11y": "פרטי ההזמנה",
+      "alreadyBooked": "כבר הוזמן",
+      "notBookable": "לא ניתן להזמין דרך Layla",
+      "bookOnPartnerSite": "להזמנה באתר השותף",
+      "bookOnWeb": "להזמנה באתר",
+      "waiting": "בודקים מחירים וזמינות בזמן אמת…",
+      "unavailableNotice": "כדי להמשיך, בטלו את הסימון או החליפו את מה שכבר לא זמין",
+      "checkFailedNotice": "לא הצלחנו לבדוק חלק מהפריטים מול הספק. נסו שוב, או בטלו את הסימון שלהם כדי להמשיך",
+      "loadFailedRetry": "לא הצלחנו לטעון את פריטי הטיול. בדקו את החיבור ונסו שוב.",
+      "retry": "ניסיון חוזר",
+      "total": "סה״כ",
+      "todayAndAtProperty": "${today} היום + ${atProperty} במקום הלינה"
+    },
+    "info": {
+      "title": "פרטי ההזמנה",
+      "address": "כתובת",
+      "stay": "שהייה",
+      "room": "חדר",
+      "guests": "אורחים",
+      "price": "מחיר",
+      "perNight": "${amount} ללילה",
+      "perNightTaxes": "${amount} ללילה, כולל מיסים",
+      "payAtSpot": "תשלום במקום",
+      "payAtSpotHotel": "תשלום במלון",
+      "payAtSpotCar": "תשלום בדלפק",
+      "payAtSpotActivity": "תשלום בפעילות",
+      "payAtSpotNote": "לא כלול בסה״כ. משלמים את זה במקום.",
+      "freeCancellation": "ביטול חינם",
+      "freeCancellationUntil": "ביטול חינם עד ${date}",
+      "refundWithFee": "החזר בתשלום עמלה",
+      "nonRefundable": "ללא החזר",
+      "detailsAndTerms": "פרטים ותנאים",
+      "providedBy": "מסופק על ידי ${name}",
+      "base": "מחיר",
+      "taxesAndFees": "מיסים ועמלות",
+      "sectionOther": "מידע נוסף",
+      "fees": {
+        "mandatoryFee": "עמלת חובה",
+        "resortFee": "דמי ריזורט",
+        "mandatoryTax": "מס חובה",
+        "cityTax": "מס עירוני",
+        "touristTax": "מס תיירות",
+        "counter": "ההשכרה, באיסוף",
+        "venue": "לתשלום במקום",
+        "other": "עמלה"
+      },
+      "sections": {
+        "checkinInstructions": "הוראות צ'ק-אין",
+        "finePrint": "האותיות הקטנות",
+        "knowBeforeYouGo": "כדאי לדעת לפני היציאה",
+        "rentalRules": "תנאי ההשכרה"
+      }
+    },
+    "details": {
+      "title": "נוסעים",
+      "travellerLead": "נוסע ${n} · איש קשר ראשי",
+      "traveller": "נוסע ${n}",
+      "neededBy": "עבור ${items}",
+      "missingCount": {
+        "one": "חסר פרט אחד",
+        "two": "חסרים 2 פרטים",
+        "many": "חסרים ${n} פרטים",
+        "other": "חסרים ${n} פרטים"
+      },
+      "complete": "הושלם · עריכה",
+      "edit": "עריכה",
+      "airlineNameHint": "הזינו את השם של כל נוסע בטיסה בדיוק כמו בדרכון שלו.",
+      "checking": "בודקים מה הטיול שלכם צריך…",
+      "checkFailed": "לא הצלחנו לבדוק אילו פרטים ההזמנות שלכם צריכות. בדקו את החיבור ונסו שוב.",
+      "retry": "ניסיון חוזר",
+      "email": "אימייל",
+      "day": "יום",
+      "month": "חודש",
+      "year": "שנה",
+      "needsMoreTravellers": "${item} דורש יותר נוסעים ממה שיש בטיול הזה.",
+      "needsDetailsElsewhere": "${item} דורש פרטים שאי אפשר לאסוף כאן. הזמינו אותו ב-layla.ai או בטלו את הסימון.",
+      "driver": "הנהג הראשי של הרכב השכור",
+      "driverFor": "נהג עבור ${car}",
+      "questionsTitle": "שאלות על ההזמנה",
+      "questionRequired": "הספק צריך את התשובה הזו.",
+      "questionUnlabelled": "התשובה שלכם",
+      "gapsNotice": {
+        "one": "עדיין חסר פרט אחד",
+        "two": "עדיין חסרים 2 פרטים",
+        "many": "עדיין חסרים ${n} פרטים",
+        "other": "עדיין חסרים ${n} פרטים"
+      },
+      "blocked": "אי אפשר להמשיך עדיין. חזרו לסקירה ובדקו את הטיול.",
+      "unavailableBack": "משהו כבר לא זמין. חזרו לסקירה כדי לבטל את הסימון או להחליף אותו.",
+      "required": {
+        "title": "בחרו תואר. חברת התעופה צריכה אותו.",
+        "gender": "בחרו מגדר. חברת התעופה צריכה אותו.",
+        "givenName": "הוסיפו שם פרטי.",
+        "middleName": "הוסיפו שמות אמצעיים.",
+        "familyName": "הוסיפו שם משפחה.",
+        "email": "הוסיפו כתובת אימייל.",
+        "phone": "הוסיפו מספר טלפון עם קידומת מדינה.",
+        "dateOfBirth": "הוסיפו תאריך לידה.",
+        "nationality": "הוסיפו אזרחות.",
+        "passport": "הוסיפו מספר דרכון, מדינה מנפיקה ותאריך תפוגה.",
+        "passportNumber": "הוסיפו מספר דרכון.",
+        "passportCountry": "הוסיפו את המדינה שהנפיקה את הדרכון.",
+        "passportExpiry": "הוסיפו את תאריך התפוגה של הדרכון.",
+        "question": "הספק צריך את התשובה הזו."
+      },
+      "invalid": {
+        "phone": "הוסיפו קידומת מדינה, למשל +972 50 123 4567.",
+        "phoneCountry": "אנחנו לא יכולים לקבל מספרי טלפון מהמדינה הזו. השתמשו במספר ממדינה אחרת.",
+        "email": "הזינו כתובת אימייל תקינה.",
+        "givenName": "השתמשו בשם הפרטי ובשמות האמצעיים כמו בדרכון: לפחות 2 אותיות, ועד 20 תווים ביחד.",
+        "middleName": "השתמשו בשמות האמצעיים כמו בדרכון.",
+        "familyName": "השתמשו בשם המשפחה המלא כמו בדרכון, לא באות ראשונה: לפחות 2 אותיות, ועד 20 תווים.",
+        "dateOfBirth": "הזינו תאריך לידה תקין.",
+        "nationality": "הזינו את קוד האזרחות בן 2 האותיות.",
+        "passportNumber": "הזינו את המספר כפי שהוא מודפס בדרכון.",
+        "passportCountry": "הזינו את קוד המדינה המנפיקה בן 2 האותיות.",
+        "passportExpiry": "הזינו תאריך תפוגה תקין לדרכון.",
+        "title": "בחרו תואר.",
+        "gender": "בחרו מגדר.",
+        "passport": "בדקו את מספר הדרכון, המדינה המנפיקה ותאריך התפוגה."
+      },
+      "ageMismatch": "המחיר של הטיסה הזו חושב לנוסע בן ${expected}, אבל לפי תאריך הלידה הזה הוא יהיה בן ${age} בטיסה האחרונה. בדקו את התאריך, או עדכנו את הנוסעים בטיול כדי שנחפש את הטיסה מחדש."
+    },
+    "pay": {
+      "title": "פרטי תשלום",
+      "holdNote": "נקפיא עד ${amount} בכרטיס שלכם ונחייב רק על מה שנזמין. כל מה שלא נשתמש בו משתחרר אוטומטית.",
+      "agree": "בתשלום אתם מסכימים ל${terms} ול${privacy} של Layla, וגם לתנאים של כל ספק.",
+      "termsLink": "תנאים",
+      "privacyLink": "מדיניות הפרטיות",
+      "booking": "ההזמנה שלכם",
+      "supplierTerms": "התנאים וההגבלות של הספק",
+      "cta": "אישור ותשלום ${amount}",
+      "taxesHotel": "המיסים הם חיובי השבת מס המשולמים לספקים (למשל מלונות); לפרטים, עיינו בתנאי השימוש שלנו. דמי השירות נגבים כתמורה על הטיפול בהזמנה שלכם ועשויים לכלול עמלות שהספקים גובים.",
+      "taxesCar": "המיסים הם חיובי השבת מס שאנחנו משלמים לספקי נסיעות (למשל חברות השכרת רכב) ו/או מעבירים בעצמנו. העמלות עשויות לכלול חיובים נוספים שספקי הנסיעות גובים.",
+      "poweredBy": "מופעל על ידי",
+      "expediaLogoAlt": "Expedia",
+      "errors": {
+        "priceChanged": "חלק מהמחירים השתנו מאז שהתחלתם. בדקו את הסכומים המעודכנים.",
+        "unavailable": "חלק מהפריטים כבר לא זמינים. בדקו אותם לפני התשלום.",
+        "missingDetails": "עדיין חסרים חלק מפרטי הנוסעים.",
+        "generic": "משהו השתבש. נסו שוב.",
+        "payment": "לא הצלחנו לאשר את התשלום. נסו שוב.",
+        "signIn": "התחברו כדי לשלם. הטיול והפרטים שהזנתם נשארים כמו שהם."
+      }
+    },
+    "progress": {
+      "title": "מזמינים את הטיול שלכם",
+      "status": {
+        "authorising": "מאשרים את התשלום…",
+        "booking": "מזמינים את הטיול…",
+        "awaiting_user": "אנחנו צריכים מכם החלטה מהירה",
+        "capturing": "משלימים את התשלום…",
+        "completed": "הטיול שלכם הוזמן",
+        "partially_completed": "הטיול שלכם הוזמן, חוץ מהפריטים שמסומנים למטה. עליהם לא חויבתם",
+        "failed": "לא הצלחנו להזמין את הטיול. הסכום שהוקפא בכרטיס שוחרר",
+        "needs_manual_resolution": "הצוות שלנו צריך להשלים את ההזמנה",
+        "abandoned": "התשלום לא הושלם"
+      },
+      "eyebrow": {
+        "progress": "התקדמות",
+        "payment": "תשלום",
+        "items": "ההזמנות שלכם"
+      },
+      "doneOf": "${done} מתוך ${total} הושלמו",
+      "closeable": "אפשר לסגור את הדף. נשלח לכם אימייל כשהכול יאושר.",
+      "paymentAuthorised": "התשלום אושר",
+      "held": "${amount} מוקפאים בכרטיס שלכם בזמן שאנחנו מזמינים.",
+      "charged": "חויב ${charged} · שוחרר ${released}",
+      "itemStatus": {
+        "pending": "ממתין",
+        "held": "שמור",
+        "booking_started": "מזמינים…",
+        "booked": "הוזמן",
+        "awaiting_user": "נדרשת החלטה שלכם",
+        "failed": "לא הוזמן",
+        "cancelled": "בוטל"
+      },
+      "reference": "אסמכתה ${ref}",
+      "payAtProperty": "${amount} לתשלום במקום הלינה או בדלפק ההשכרה",
+      "notCharged": "לא חויב: שוחרר מהסכום שהוקפא בכרטיס.",
+      "failure": {
+        "soldOut": "${title} אזל בזמן שהזמנו, אז עצרנו וביטלנו את כל השאר.",
+        "declined": "ביטלתם כשהמחיר של ${title} עלה, אז ביטלנו את כל השאר.",
+        "decisionTimeout": "לא קיבלנו תשובה לגבי המחיר החדש של ${title}, אז ביטלנו את כל השאר.",
+        "customerData": "חברת התעופה או הספק לא קיבלו את פרטי הנוסעים עבור ${title}, אז עצרנו וביטלנו את שאר ההזמנה. בדקו את פרטי הנוסעים ונסו שוב."
+      },
+      "needsTeam": {
+        "title": "לא הצלחנו להשלים אוטומטית אחת מההזמנות שלכם",
+        "body": "משהו השתבש אצל אחד הספקים, ולא הצלחנו לאשר או לבטל את ההזמנה הזו בעצמנו. הצוות שלנו יטפל בזה. עד אז לא יחויב שום סכום נוסף בכרטיס שלכם."
+      },
+      "seeDetails": "לפרטי ההזמנה",
+      "seeBookings": "להזמנות שלי",
+      "loadFailed": "לא הצלחנו לטעון את התקדמות ההזמנה.",
+      "retry": "ניסיון חוזר"
+    },
+    "decision": {
+      "title": "המחיר של ${title} עלה",
+      "deadline": "יש לכם עד ${date} להחליט.",
+      "wasNow": "המחיר היה ${before} ועכשיו הוא ${after}.",
+      "accept": "אישור המחיר החדש",
+      "cancel": "ביטול ההזמנה",
+      "cancelNote": "ביטול מבטל את כל מה שכבר הוזמן לטיול הזה ומשחרר את הסכום שהוקפא בכרטיס, חוץ ממה שספק לא מבטל."
+    },
+    "topUp": {
+      "title": "אישור המחיר החדש",
+      "body": "הסכום החדש גבוה ב-${amount} מהסכום שמוקפא כרגע בכרטיס. אשרו הקפאה נוספת של הסכום הזה. עדיין תחויבו רק על מה שנזמין.",
+      "hold": "הקפאת ${amount}",
+      "notNow": "לא עכשיו"
+    },
+    "itemDetail": {
+      "stale": "לא הצלחנו לטעון את הפרטים העדכניים, אז הנה מה שיש לנו.",
+      "notFound": "לא מצאנו את ההזמנה הזו.",
+      "back": "חזרה להזמנת הטיול",
+      "title": "פרטי ההזמנה",
+      "confirmationNumber": "מספר אישור",
+      "bookingReference": "מספר הזמנה",
+      "copy": "העתקת ${value}",
+      "stay": "השהייה שלכם",
+      "checkIn": "צ'ק-אין",
+      "checkOut": "צ'ק-אאוט",
+      "guest": "אורח",
+      "rental": "הרכב השכור שלכם",
+      "pickUp": "איסוף",
+      "dropOff": "החזרה",
+      "driver": "נהג",
+      "activity": "הפעילות שלכם",
+      "when": "מתי",
+      "meetingPoint": "נקודת מפגש",
+      "tickets": "כרטיסים",
+      "voucher": "פתיחת השובר",
+      "flights": "הטיסות שלכם",
+      "passengers": "נוסעים",
+      "transfer": "ההסעה שלכם",
+      "ticket": "פתיחת הכרטיס"
+    },
+    "bookingsTab": {
+      "status": {
+        "authorising": "מאשרים תשלום",
+        "booking": "ההזמנה בתהליך",
+        "awaiting_user": "נדרשת החלטה שלכם",
+        "capturing": "בהשלמה",
+        "completed": "הוזמן",
+        "partially_completed": "הוזמן חלקית",
+        "failed": "לא הוזמן",
+        "needs_manual_resolution": "בטיפול הצוות שלנו",
+        "abandoned": "לא הושלם"
+      },
+      "countBooked": "הוזמנו: $n",
+      "countInProgress": "בתהליך: $n",
+      "countNeedsDecision": "ממתינים להחלטה: $n",
+      "countNotBooked": "לא הוזמנו: $n"
+    },
+    "cancelItem": {
+      "button": "ביטול ההזמנה הזו",
+      "title": "לבטל את ${title}?",
+      "body": "תקבלו בחזרה ${amount} לכרטיס.",
+      "changed": "ההחזר עכשיו הוא ${amount}. עדיין רוצים לבטל?",
+      "keep": "השארת ההזמנה",
+      "confirm": "כן, לבטל",
+      "nonRefundable": "אי אפשר לקבל החזר על ההזמנה הזו.",
+      "contactUs": "כדי לבטל את ההזמנה הזו, צרו איתנו קשר.",
+      "refunded": "בוטל · ${amount} הוחזרו",
+      "refundPending": "בוטל · ההחזר בדרך",
+      "refundFailed": "בוטל · לא הצלחנו להחזיר את הכסף אוטומטית. הצוות שלנו ייצור איתכם קשר.",
+      "inProgress": "הביטול בתהליך. בדקו שוב בעוד דקה.",
+      "refused": "לא הצלחנו לבטל את ההזמנה הזו. נסו שוב או צרו איתנו קשר.",
+      "failed": "לא הצלחנו להתחבר ל-Layla כדי לבטל את ההזמנה הזו. בדקו את החיבור ונסו שוב."
+    }
   },
   "payment_methods": {
     "title": "אמצעי תשלום",

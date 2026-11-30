@@ -3118,7 +3118,7 @@
     "video_copied": "Video-ID: ${videoId} succesvol gekopieerd"
   },
   "checkout": {
-    "title": "Checkout",
+    "title": "Afrekenen",
     "method": {
       "title": "Hoe wil je boeken?",
       "subtitle": "Betaal nu en wij regelen de boekingen, of laat je helpen door een reisadviseur.",
@@ -3129,29 +3129,29 @@
       "rail": "Adviseur"
     },
     "details": {
-      "title": "What are we booking?",
-      "subtitle": "Pick the items you'd like to pay for now.",
-      "travelerDetails": "Traveler details",
-      "phone": "Phone number",
-      "travelDocument": "Travel document / ID",
-      "perPerson": "per person",
-      "addTravelDoc": "Add travel document",
-      "continueToPay": "Continue"
+      "title": "Wat boeken we?",
+      "subtitle": "Kies wat je nu wilt betalen.",
+      "travelerDetails": "Reizigersgegevens",
+      "phone": "Telefoonnummer",
+      "travelDocument": "Reisdocument / ID-bewijs",
+      "perPerson": "per persoon",
+      "addTravelDoc": "Reisdocument toevoegen",
+      "continueToPay": "Doorgaan"
     },
     "confirm": {
-      "title": "Review & pay",
-      "subtitle": "Check the details before paying.",
-      "pay": "Pay ${amount}",
-      "payNow": "Pay now",
+      "title": "Controleren en betalen",
+      "subtitle": "Controleer de gegevens voordat je betaalt.",
+      "pay": "${amount} betalen",
+      "payNow": "Nu betalen",
       "secureTitle": "Veilig afrekenen",
       "poweredByStripe": "Mogelijk gemaakt door Stripe · SSL-versleuteld",
       "noSelection": "Niets geselecteerd: ga terug en kies wat je wilt boeken."
     },
     "totals": {
-      "total": "Total",
-      "alreadyPaid": "Already paid",
-      "toPayNow": "To pay now",
-      "paidEarlier": "Paid earlier: ${amount}"
+      "total": "Totaal",
+      "alreadyPaid": "Al betaald",
+      "toPayNow": "Nu te betalen",
+      "paidEarlier": "Eerder betaald: ${amount}"
     },
     "bookingStatus": {
       "booked": "Geboekt",
@@ -3162,26 +3162,26 @@
       "alreadyBookedNotice": "Sommige items in uw winkelmand zijn al geboekt. Ze zijn uit uw totaal gehaald."
     },
     "categories": {
-      "accommodation": "Stays",
-      "flight": "Flights",
+      "accommodation": "Verblijven",
+      "flight": "Vluchten",
       "transfer": "Transfers",
-      "activity": "Activities",
-      "carRental": "Car rental"
+      "activity": "Activiteiten",
+      "carRental": "Huurauto's"
     },
     "success": {
-      "title": "Payment confirmed",
-      "subtitle": "We've got it from here — your bookings are being arranged.",
-      "amountPaid": "Amount paid",
-      "tripTotal": "Trip total",
-      "remaining": "Remaining",
-      "done": "Done",
+      "title": "Betaling bevestigd",
+      "subtitle": "Vanaf hier regelen wij het: je boekingen worden nu geregeld.",
+      "amountPaid": "Betaald bedrag",
+      "tripTotal": "Totaal reis",
+      "remaining": "Nog te betalen",
+      "done": "Klaar",
       "backToTrip": "Terug naar mijn reis"
     },
     "errors": {
-      "paymentFailed": "Payment failed. Please try again.",
-      "nothingToPay": "Everything's already paid for.",
-      "notAvailable": "Checkout isn't available right now.",
-      "quoteExpired": "Some prices have expired. Refreshing…"
+      "paymentFailed": "Betaling mislukt. Probeer het opnieuw.",
+      "nothingToPay": "Alles is al betaald.",
+      "notAvailable": "Afrekenen is nu niet mogelijk.",
+      "quoteExpired": "Sommige prijzen zijn verlopen. Bijwerken…"
     },
     "online": {
       "title": "Online afrekenen",
@@ -4896,6 +4896,283 @@
     "today": "Uitzicht van vandaag",
     "all": "Alle achtergronden",
     "credit": "Foto van ${photographer} op Unsplash"
+  },
+  "directBooking": {
+    "review": {
+      "checking": "Beschikbaarheid controleren…",
+      "confirmed": "Beschikbaar · prijs bevestigd",
+      "priceUp": "Prijs ${amount} gestegen",
+      "priceDown": "Prijs ${amount} gedaald",
+      "unavailable": "Niet meer beschikbaar",
+      "noRoomsLeft": "Geen kamers meer",
+      "categoryTrains": "Treinen",
+      "categoryOther": "Overig",
+      "checkFailed": "Kan nu niet controleren",
+      "change": "Wijzigen",
+      "detailsA11y": "Boekingsdetails",
+      "alreadyBooked": "Al geboekt",
+      "notBookable": "Niet te boeken via Layla",
+      "bookOnPartnerSite": "Boek op de partnersite",
+      "bookOnWeb": "Boek op het web",
+      "waiting": "Actuele prijzen en beschikbaarheid controleren…",
+      "unavailableNotice": "Vink uit of vervang wat niet meer beschikbaar is om door te gaan",
+      "checkFailedNotice": "We konden sommige onderdelen niet controleren bij de aanbieder. Probeer het opnieuw of vink ze uit om door te gaan",
+      "loadFailedRetry": "We konden de onderdelen van je reis niet laden. Controleer je verbinding en probeer het opnieuw.",
+      "retry": "Opnieuw proberen",
+      "total": "Totaal",
+      "todayAndAtProperty": "${today} vandaag + ${atProperty} ter plaatse"
+    },
+    "info": {
+      "title": "Boekingsdetails",
+      "address": "Adres",
+      "stay": "Verblijf",
+      "room": "Kamer",
+      "guests": "Gasten",
+      "price": "Prijs",
+      "perNight": "${amount} per nacht",
+      "perNightTaxes": "${amount} per nacht, incl. belastingen",
+      "payAtSpot": "Ter plaatse betalen",
+      "payAtSpotHotel": "Betalen in het hotel",
+      "payAtSpotCar": "Betalen bij de balie",
+      "payAtSpotActivity": "Betalen bij de activiteit",
+      "payAtSpotNote": "Niet inbegrepen in je totaal. Dit betaal je ter plaatse.",
+      "freeCancellation": "Gratis annuleren",
+      "freeCancellationUntil": "Gratis annuleren tot ${date}",
+      "refundWithFee": "Terugbetaling met kosten",
+      "nonRefundable": "Niet restitueerbaar",
+      "detailsAndTerms": "Details en voorwaarden",
+      "providedBy": "Aangeboden door ${name}",
+      "base": "Prijs",
+      "taxesAndFees": "Belastingen en kosten",
+      "sectionOther": "Meer informatie",
+      "fees": {
+        "mandatoryFee": "Verplichte kosten",
+        "resortFee": "Resortkosten",
+        "mandatoryTax": "Verplichte belasting",
+        "cityTax": "Stadsbelasting",
+        "touristTax": "Toeristenbelasting",
+        "counter": "De huur, bij het ophalen",
+        "venue": "Te betalen ter plaatse",
+        "other": "Kosten"
+      },
+      "sections": {
+        "checkinInstructions": "Instructies voor inchecken",
+        "finePrint": "Kleine lettertjes",
+        "knowBeforeYouGo": "Goed om te weten",
+        "rentalRules": "Huurvoorwaarden"
+      }
+    },
+    "details": {
+      "title": "Reizigers",
+      "travellerLead": "Reiziger ${n} · hoofdcontact",
+      "traveller": "Reiziger ${n}",
+      "neededBy": "Voor ${items}",
+      "missingCount": {
+        "one": "${n} gegeven ontbreekt",
+        "other": "${n} gegevens ontbreken"
+      },
+      "complete": "Compleet · Bewerken",
+      "edit": "Bewerken",
+      "airlineNameHint": "Vul de naam van elke reiziger die vliegt precies zo in als in het paspoort.",
+      "checking": "We controleren wat je reis nodig heeft…",
+      "checkFailed": "We konden niet controleren welke gegevens je boekingen nodig hebben. Controleer je verbinding en probeer het opnieuw.",
+      "retry": "Opnieuw proberen",
+      "email": "E-mail",
+      "day": "Dag",
+      "month": "Maand",
+      "year": "Jaar",
+      "needsMoreTravellers": "${item} heeft meer reizigers nodig dan deze reis heeft.",
+      "needsDetailsElsewhere": "${item} heeft gegevens nodig die we hier niet kunnen verzamelen. Boek dit op layla.ai of vink het uit.",
+      "driver": "Hoofdbestuurder van de huurauto",
+      "driverFor": "Bestuurder voor ${car}",
+      "questionsTitle": "Vragen over de boeking",
+      "questionRequired": "De aanbieder heeft dit antwoord nodig.",
+      "questionUnlabelled": "Je antwoord",
+      "gapsNotice": {
+        "one": "Er ontbreekt nog ${n} gegeven",
+        "other": "Er ontbreken nog ${n} gegevens"
+      },
+      "blocked": "We kunnen nog niet verder. Ga terug naar het overzicht en controleer je reis.",
+      "unavailableBack": "Iets is niet meer beschikbaar. Ga terug naar het overzicht om het uit te vinken of te vervangen.",
+      "required": {
+        "title": "Kies een aanhef. De luchtvaartmaatschappij heeft die nodig.",
+        "gender": "Kies een geslacht. De luchtvaartmaatschappij heeft dit nodig.",
+        "givenName": "Vul de voornaam in.",
+        "middleName": "Vul de tweede voornamen in.",
+        "familyName": "Vul de achternaam in.",
+        "email": "Vul een e-mailadres in.",
+        "phone": "Vul een telefoonnummer met landcode in.",
+        "dateOfBirth": "Vul een geboortedatum in.",
+        "nationality": "Vul de nationaliteit in.",
+        "passport": "Vul het paspoortnummer, het land van afgifte en de vervaldatum in.",
+        "passportNumber": "Vul het paspoortnummer in.",
+        "passportCountry": "Vul het land van afgifte van het paspoort in.",
+        "passportExpiry": "Vul de vervaldatum van het paspoort in.",
+        "question": "De aanbieder heeft dit antwoord nodig."
+      },
+      "invalid": {
+        "phone": "Voeg de landcode toe, bijv. +31 6 12345678.",
+        "phoneCountry": "We kunnen geen telefoonnummers uit dit land accepteren. Gebruik een nummer uit een ander land.",
+        "email": "Vul een geldig e-mailadres in.",
+        "givenName": "Gebruik de voornaam en tweede voornamen zoals in het paspoort: minstens 2 letters, samen maximaal 20 tekens.",
+        "middleName": "Gebruik de tweede voornamen zoals in het paspoort.",
+        "familyName": "Gebruik de volledige achternaam zoals in het paspoort, geen initiaal: minstens 2 letters, maximaal 20 tekens.",
+        "dateOfBirth": "Vul een geldige geboortedatum in.",
+        "nationality": "Vul de nationaliteitscode van 2 letters in.",
+        "passportNumber": "Vul het nummer in zoals het in het paspoort staat.",
+        "passportCountry": "Vul de landcode van 2 letters van het land van afgifte in.",
+        "passportExpiry": "Vul een geldige vervaldatum van het paspoort in.",
+        "title": "Kies een aanhef.",
+        "gender": "Kies een geslacht.",
+        "passport": "Controleer het paspoortnummer, het land van afgifte en de vervaldatum."
+      },
+      "ageMismatch": "Deze vlucht is geprijsd voor iemand van ${expected} jaar, maar met deze geboortedatum is deze persoon ${age} bij de laatste vlucht. Controleer de datum of pas de reizigers in je reis aan, zodat we de vlucht opnieuw zoeken."
+    },
+    "pay": {
+      "title": "Betaalgegevens",
+      "holdNote": "We reserveren tot ${amount} op je kaart en schrijven alleen af wat we boeken. Wat we niet gebruiken, wordt automatisch vrijgegeven.",
+      "agree": "Door te betalen ga je akkoord met de ${terms} en het ${privacy} van Layla en met de voorwaarden van elke aanbieder.",
+      "termsLink": "Voorwaarden",
+      "privacyLink": "Privacybeleid",
+      "booking": "Je boeking",
+      "supplierTerms": "Algemene voorwaarden van de aanbieder",
+      "cta": "Bevestigen en ${amount} betalen",
+      "taxesHotel": "De belastingen zijn kosten voor belastingverhaal die aan aanbieders (bijv. hotels) worden betaald; zie onze Gebruiksvoorwaarden voor details. Servicekosten houden we in als vergoeding voor het afhandelen van je boeking; ze kunnen kosten van aanbieders bevatten.",
+      "taxesCar": "Belastingen zijn kosten voor belastingverhaal die we aan reisaanbieders (bijv. autoverhuurbedrijven) betalen en/of zelf afdragen. Kosten kunnen extra bedragen van de reisaanbieders bevatten.",
+      "poweredBy": "Mogelijk gemaakt door",
+      "expediaLogoAlt": "Expedia",
+      "errors": {
+        "priceChanged": "Sommige prijzen zijn veranderd sinds je begon. Controleer de nieuwe totalen.",
+        "unavailable": "Sommige onderdelen zijn niet meer beschikbaar. Controleer ze voordat je betaalt.",
+        "missingDetails": "Er ontbreken nog reizigersgegevens.",
+        "generic": "Er ging iets mis. Probeer het opnieuw.",
+        "payment": "Je betaling kon niet worden bevestigd. Probeer het opnieuw.",
+        "signIn": "Log in om te betalen. Je reis en de ingevulde gegevens blijven zoals ze zijn."
+      }
+    },
+    "progress": {
+      "title": "Je reis boeken",
+      "status": {
+        "authorising": "Je betaling bevestigen…",
+        "booking": "Je reis boeken…",
+        "awaiting_user": "We hebben snel een beslissing van je nodig",
+        "capturing": "Je betaling afronden…",
+        "completed": "Je reis is geboekt",
+        "partially_completed": "Je reis is geboekt, behalve de onderdelen die hieronder zijn gemarkeerd. Die worden niet afgeschreven",
+        "failed": "We konden je reis niet boeken. De reservering op je kaart is vrijgegeven",
+        "needs_manual_resolution": "Ons team moet je boeking afronden",
+        "abandoned": "De betaling is niet afgerond"
+      },
+      "eyebrow": {
+        "progress": "Voortgang",
+        "payment": "Betaling",
+        "items": "Je boekingen"
+      },
+      "doneOf": "${done} van ${total} klaar",
+      "closeable": "Je kunt deze pagina sluiten. We mailen je zodra alles is bevestigd.",
+      "paymentAuthorised": "Betaling geautoriseerd",
+      "held": "${amount} is gereserveerd op je kaart terwijl we boeken.",
+      "charged": "Afgeschreven ${charged} · vrijgegeven ${released}",
+      "itemStatus": {
+        "pending": "Wacht",
+        "held": "Gereserveerd",
+        "booking_started": "Boeken…",
+        "booked": "Geboekt",
+        "awaiting_user": "Jouw beslissing nodig",
+        "failed": "Niet geboekt",
+        "cancelled": "Geannuleerd"
+      },
+      "reference": "Referentie ${ref}",
+      "payAtProperty": "${amount} te betalen bij de accommodatie of de verhuurbalie",
+      "notCharged": "Niet afgeschreven: vrijgegeven van de reservering op je kaart.",
+      "failure": {
+        "soldOut": "${title} raakte uitverkocht terwijl we boekten, dus zijn we gestopt en hebben we al het andere geannuleerd.",
+        "declined": "Je annuleerde toen de prijs van ${title} steeg, dus hebben we al het andere geannuleerd.",
+        "decisionTimeout": "We hoorden niets over de nieuwe prijs van ${title}, dus hebben we al het andere geannuleerd.",
+        "customerData": "De luchtvaartmaatschappij of aanbieder accepteerde de reizigersgegevens voor ${title} niet, dus zijn we gestopt en hebben we de rest van je boeking teruggedraaid. Controleer de reizigersgegevens en probeer het opnieuw."
+      },
+      "needsTeam": {
+        "title": "We konden een van je boekingen niet automatisch afronden",
+        "body": "Er ging iets mis bij een aanbieder en we konden die boeking niet zelf bevestigen of terugdraaien. Ons team lost het op. Tot die tijd wordt er niets meer van je kaart afgeschreven."
+      },
+      "seeDetails": "Boekingsdetails bekijken",
+      "seeBookings": "Mijn boekingen bekijken",
+      "loadFailed": "We konden de voortgang van je boeking niet laden.",
+      "retry": "Opnieuw proberen"
+    },
+    "decision": {
+      "title": "De prijs van ${title} is gestegen",
+      "deadline": "Je hebt tot ${date} om te beslissen.",
+      "wasNow": "Het was ${before} en is nu ${after}.",
+      "accept": "Nieuwe prijs accepteren",
+      "cancel": "Boeking annuleren",
+      "cancelNote": "Annuleren draait alles terug wat al voor deze reis is geboekt en geeft de reservering op je kaart vrij, behalve wat een aanbieder niet annuleert."
+    },
+    "topUp": {
+      "title": "Nieuwe prijs goedkeuren",
+      "body": "Het nieuwe totaal is ${amount} hoger dan de huidige reservering op je kaart. Bevestig een extra reservering voor dit bedrag. Je betaalt nog steeds alleen voor wat we boeken.",
+      "hold": "${amount} reserveren",
+      "notNow": "Nu niet"
+    },
+    "itemDetail": {
+      "stale": "We konden de nieuwste details niet laden, dus dit is wat we hebben.",
+      "notFound": "We konden deze boeking niet vinden.",
+      "back": "Terug naar je reisboeking",
+      "title": "Boekingsdetails",
+      "confirmationNumber": "Bevestigingsnummer",
+      "bookingReference": "Boekingsreferentie",
+      "copy": "${value} kopiëren",
+      "stay": "Je verblijf",
+      "checkIn": "Inchecken",
+      "checkOut": "Uitchecken",
+      "guest": "Gast",
+      "rental": "Je huurauto",
+      "pickUp": "Ophalen",
+      "dropOff": "Inleveren",
+      "driver": "Bestuurder",
+      "activity": "Je activiteit",
+      "when": "Wanneer",
+      "meetingPoint": "Verzamelpunt",
+      "tickets": "Tickets",
+      "voucher": "Voucher openen",
+      "flights": "Je vluchten",
+      "passengers": "Passagiers",
+      "transfer": "Je transfer",
+      "ticket": "Ticket openen"
+    },
+    "bookingsTab": {
+      "status": {
+        "authorising": "Betaling bevestigen",
+        "booking": "Boeking bezig",
+        "awaiting_user": "Jouw beslissing nodig",
+        "capturing": "Afronden",
+        "completed": "Geboekt",
+        "partially_completed": "Deels geboekt",
+        "failed": "Niet geboekt",
+        "needs_manual_resolution": "Bij ons team",
+        "abandoned": "Niet afgerond"
+      },
+      "countBooked": "$n geboekt",
+      "countInProgress": "$n bezig",
+      "countNeedsDecision": "$n te beslissen",
+      "countNotBooked": "$n niet geboekt"
+    },
+    "cancelItem": {
+      "button": "Deze boeking annuleren",
+      "title": "${title} annuleren?",
+      "body": "Je krijgt ${amount} terug op je kaart.",
+      "changed": "De terugbetaling is nu ${amount}. Wil je nog steeds annuleren?",
+      "keep": "Boeking houden",
+      "confirm": "Ja, annuleren",
+      "nonRefundable": "Deze boeking kan niet worden terugbetaald.",
+      "contactUs": "Neem contact met ons op om deze boeking te annuleren.",
+      "refunded": "Geannuleerd · ${amount} terugbetaald",
+      "refundPending": "Geannuleerd · terugbetaling onderweg",
+      "refundFailed": "Geannuleerd · we konden dit niet automatisch terugbetalen. Ons team neemt contact met je op.",
+      "inProgress": "Annulering bezig. Kijk over een minuut nog eens.",
+      "refused": "We konden deze boeking niet annuleren. Probeer het opnieuw of neem contact met ons op.",
+      "failed": "We konden Layla niet bereiken om deze boeking te annuleren. Controleer je verbinding en probeer het opnieuw."
+    }
   },
   "payment_methods": {
     "title": "Betaalmethoden",

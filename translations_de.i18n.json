@@ -3118,7 +3118,7 @@
     "video_copied": "Video-ID: ${videoId} wurde erfolgreich kopiert"
   },
   "checkout": {
-    "title": "Checkout",
+    "title": "Kasse",
     "method": {
       "title": "Wie möchtest du buchen?",
       "subtitle": "Jetzt bezahlen, wir übernehmen die Buchungen, oder dir von einem Reiseberater helfen lassen.",
@@ -3129,29 +3129,29 @@
       "rail": "Berater"
     },
     "details": {
-      "title": "What are we booking?",
-      "subtitle": "Pick the items you'd like to pay for now.",
-      "travelerDetails": "Traveler details",
-      "phone": "Phone number",
-      "travelDocument": "Travel document / ID",
-      "perPerson": "per person",
-      "addTravelDoc": "Add travel document",
-      "continueToPay": "Continue"
+      "title": "Was buchen wir?",
+      "subtitle": "Wähle, was du jetzt bezahlen möchtest.",
+      "travelerDetails": "Angaben zu Reisenden",
+      "phone": "Telefonnummer",
+      "travelDocument": "Reisedokument / Ausweis",
+      "perPerson": "pro Person",
+      "addTravelDoc": "Reisedokument hinzufügen",
+      "continueToPay": "Weiter"
     },
     "confirm": {
-      "title": "Review & pay",
-      "subtitle": "Check the details before paying.",
-      "pay": "Pay ${amount}",
-      "payNow": "Pay now",
+      "title": "Prüfen & bezahlen",
+      "subtitle": "Prüf die Angaben, bevor du bezahlst.",
+      "pay": "${amount} zahlen",
+      "payNow": "Jetzt bezahlen",
       "secureTitle": "Sicherer Checkout",
       "poweredByStripe": "Powered by Stripe · SSL-verschlüsselt",
       "noSelection": "Nichts ausgewählt – geh zurück und wähle aus, was du buchen möchtest."
     },
     "totals": {
-      "total": "Total",
-      "alreadyPaid": "Already paid",
-      "toPayNow": "To pay now",
-      "paidEarlier": "Paid earlier: ${amount}"
+      "total": "Gesamt",
+      "alreadyPaid": "Bereits bezahlt",
+      "toPayNow": "Jetzt zu zahlen",
+      "paidEarlier": "Bereits bezahlt: ${amount}"
     },
     "bookingStatus": {
       "booked": "Gebucht",
@@ -3162,26 +3162,26 @@
       "alreadyBookedNotice": "Einige Artikel in deinem Warenkorb sind bereits gebucht. Sie wurden aus deiner Summe entfernt."
     },
     "categories": {
-      "accommodation": "Stays",
-      "flight": "Flights",
+      "accommodation": "Unterkünfte",
+      "flight": "Flüge",
       "transfer": "Transfers",
-      "activity": "Activities",
-      "carRental": "Car rental"
+      "activity": "Aktivitäten",
+      "carRental": "Mietwagen"
     },
     "success": {
-      "title": "Payment confirmed",
-      "subtitle": "We've got it from here — your bookings are being arranged.",
-      "amountPaid": "Amount paid",
-      "tripTotal": "Trip total",
-      "remaining": "Remaining",
-      "done": "Done",
+      "title": "Zahlung bestätigt",
+      "subtitle": "Ab hier übernehmen wir. Deine Buchungen werden gerade erledigt.",
+      "amountPaid": "Bezahlter Betrag",
+      "tripTotal": "Gesamtpreis der Reise",
+      "remaining": "Restbetrag",
+      "done": "Fertig",
       "backToTrip": "Zurück zu meiner Reise"
     },
     "errors": {
-      "paymentFailed": "Payment failed. Please try again.",
-      "nothingToPay": "Everything's already paid for.",
-      "notAvailable": "Checkout isn't available right now.",
-      "quoteExpired": "Some prices have expired. Refreshing…"
+      "paymentFailed": "Zahlung fehlgeschlagen. Bitte versuch es noch mal.",
+      "nothingToPay": "Es ist schon alles bezahlt.",
+      "notAvailable": "Bezahlen ist gerade nicht möglich.",
+      "quoteExpired": "Einige Preise sind abgelaufen. Wird aktualisiert…"
     },
     "online": {
       "title": "Online bezahlen",
@@ -4896,6 +4896,283 @@
     "today": "Heutige Aussicht",
     "all": "Alle Hintergründe",
     "credit": "Foto von ${photographer} auf Unsplash"
+  },
+  "directBooking": {
+    "review": {
+      "checking": "Verfügbarkeit wird geprüft…",
+      "confirmed": "Verfügbar · Preis bestätigt",
+      "priceUp": "Preis um ${amount} gestiegen",
+      "priceDown": "Preis um ${amount} gesunken",
+      "unavailable": "Nicht mehr verfügbar",
+      "noRoomsLeft": "Keine Zimmer mehr frei",
+      "categoryTrains": "Züge",
+      "categoryOther": "Sonstiges",
+      "checkFailed": "Gerade nicht prüfbar",
+      "change": "Ändern",
+      "detailsA11y": "Buchungsdetails",
+      "alreadyBooked": "Bereits gebucht",
+      "notBookable": "Nicht über Layla buchbar",
+      "bookOnPartnerSite": "Auf der Partnerseite buchen",
+      "bookOnWeb": "Im Web buchen",
+      "waiting": "Live-Preise und Verfügbarkeit werden geprüft…",
+      "unavailableNotice": "Wähle ab oder ersetze, was nicht mehr verfügbar ist, um weiterzumachen",
+      "checkFailedNotice": "Einige Posten konnten wir beim Anbieter nicht prüfen. Versuch es noch mal oder wähle sie ab, um weiterzumachen",
+      "loadFailedRetry": "Wir konnten deine Reiseposten nicht laden. Prüf deine Verbindung und versuch es noch mal.",
+      "retry": "Erneut versuchen",
+      "total": "Gesamt",
+      "todayAndAtProperty": "${today} heute + ${atProperty} vor Ort"
+    },
+    "info": {
+      "title": "Buchungsdetails",
+      "address": "Adresse",
+      "stay": "Aufenthalt",
+      "room": "Zimmer",
+      "guests": "Gäste",
+      "price": "Preis",
+      "perNight": "${amount} pro Nacht",
+      "perNightTaxes": "${amount} pro Nacht, inkl. Steuern",
+      "payAtSpot": "Vor Ort zahlen",
+      "payAtSpotHotel": "Im Hotel zahlen",
+      "payAtSpotCar": "Am Schalter zahlen",
+      "payAtSpotActivity": "Bei der Aktivität zahlen",
+      "payAtSpotNote": "Nicht im Gesamtbetrag enthalten. Das zahlst du vor Ort.",
+      "freeCancellation": "Kostenlose Stornierung",
+      "freeCancellationUntil": "Kostenlose Stornierung bis ${date}",
+      "refundWithFee": "Erstattung gegen Gebühr",
+      "nonRefundable": "Nicht erstattbar",
+      "detailsAndTerms": "Details & Bedingungen",
+      "providedBy": "Angeboten von ${name}",
+      "base": "Preis",
+      "taxesAndFees": "Steuern und Gebühren",
+      "sectionOther": "Weitere Informationen",
+      "fees": {
+        "mandatoryFee": "Pflichtgebühr",
+        "resortFee": "Resortgebühr",
+        "mandatoryTax": "Pflichtsteuer",
+        "cityTax": "City-Tax",
+        "touristTax": "Kurtaxe",
+        "counter": "Die Miete, bei Abholung",
+        "venue": "Vor Ort fällig",
+        "other": "Gebühr"
+      },
+      "sections": {
+        "checkinInstructions": "Hinweise zum Check-in",
+        "finePrint": "Kleingedrucktes",
+        "knowBeforeYouGo": "Gut zu wissen",
+        "rentalRules": "Mietbedingungen"
+      }
+    },
+    "details": {
+      "title": "Reisende",
+      "travellerLead": "Reisende:r ${n} · Hauptkontakt",
+      "traveller": "Reisende:r ${n}",
+      "neededBy": "Für ${items}",
+      "missingCount": {
+        "one": "${n} Angabe fehlt",
+        "other": "${n} Angaben fehlen"
+      },
+      "complete": "Vollständig · Bearbeiten",
+      "edit": "Bearbeiten",
+      "airlineNameHint": "Gib die Namen aller Fluggäste genau wie im Pass ein.",
+      "checking": "Wir prüfen, was deine Reise braucht…",
+      "checkFailed": "Wir konnten nicht prüfen, welche Angaben deine Buchungen brauchen. Prüf deine Verbindung und versuch es noch mal.",
+      "retry": "Erneut versuchen",
+      "email": "E-Mail",
+      "day": "Tag",
+      "month": "Monat",
+      "year": "Jahr",
+      "needsMoreTravellers": "${item} braucht mehr Reisende, als diese Reise hat.",
+      "needsDetailsElsewhere": "${item} braucht Angaben, die wir hier nicht erfassen können. Buch das auf layla.ai oder wähle es ab.",
+      "driver": "Hauptfahrer:in des Mietwagens",
+      "driverFor": "Fahrer:in für ${car}",
+      "questionsTitle": "Fragen zur Buchung",
+      "questionRequired": "Der Anbieter braucht diese Antwort.",
+      "questionUnlabelled": "Deine Antwort",
+      "gapsNotice": {
+        "one": "${n} Angabe fehlt noch",
+        "other": "${n} Angaben fehlen noch"
+      },
+      "blocked": "Wir können noch nicht weitermachen. Geh zurück zur Übersicht und prüf deine Reise.",
+      "unavailableBack": "Etwas ist nicht mehr verfügbar. Geh zurück zur Übersicht, um es abzuwählen oder zu ersetzen.",
+      "required": {
+        "title": "Wähle eine Anrede. Die Airline braucht sie.",
+        "gender": "Wähle ein Geschlecht. Die Airline braucht es.",
+        "givenName": "Gib den Vornamen ein.",
+        "middleName": "Gib die weiteren Vornamen ein.",
+        "familyName": "Gib den Nachnamen ein.",
+        "email": "Gib eine E-Mail-Adresse ein.",
+        "phone": "Gib eine Telefonnummer mit Ländervorwahl ein.",
+        "dateOfBirth": "Gib ein Geburtsdatum ein.",
+        "nationality": "Gib die Staatsangehörigkeit ein.",
+        "passport": "Gib Passnummer, Ausstellungsland und Ablaufdatum ein.",
+        "passportNumber": "Gib die Passnummer ein.",
+        "passportCountry": "Gib das Ausstellungsland des Passes ein.",
+        "passportExpiry": "Gib das Ablaufdatum des Passes ein.",
+        "question": "Der Anbieter braucht diese Antwort."
+      },
+      "invalid": {
+        "phone": "Gib die Ländervorwahl mit an, z. B. +49 151 23456789.",
+        "phoneCountry": "Telefonnummern aus diesem Land können wir nicht annehmen. Bitte nutze eine Nummer aus einem anderen Land.",
+        "email": "Gib eine gültige E-Mail-Adresse ein.",
+        "givenName": "Vor- und weitere Vornamen wie im Pass: mindestens 2 Buchstaben, zusammen höchstens 20 Zeichen.",
+        "middleName": "Weitere Vornamen wie im Pass.",
+        "familyName": "Den vollständigen Nachnamen wie im Pass, keine Initiale: mindestens 2 Buchstaben, höchstens 20 Zeichen.",
+        "dateOfBirth": "Gib ein gültiges Geburtsdatum ein.",
+        "nationality": "Gib den zweistelligen Code der Staatsangehörigkeit ein.",
+        "passportNumber": "Gib die Passnummer genau so ein, wie sie im Pass steht.",
+        "passportCountry": "Gib den zweistelligen Code des Ausstellungslands ein.",
+        "passportExpiry": "Gib ein gültiges Ablaufdatum des Passes ein.",
+        "title": "Wähle eine Anrede.",
+        "gender": "Wähle ein Geschlecht.",
+        "passport": "Prüf Passnummer, Ausstellungsland und Ablaufdatum."
+      },
+      "ageMismatch": "Dieser Flug wurde für eine Person mit ${expected} Jahren berechnet, aber mit diesem Geburtsdatum ist sie beim letzten Flug ${age}. Prüf das Datum oder passe die Reisenden in deiner Reise an, damit wir den Flug neu suchen."
+    },
+    "pay": {
+      "title": "Zahlungsdetails",
+      "holdNote": "Wir reservieren bis zu ${amount} auf deiner Karte und berechnen nur, was wir buchen. Alles, was wir nicht brauchen, wird automatisch freigegeben.",
+      "agree": "Mit der Zahlung akzeptierst du die ${terms} und die ${privacy} von Layla sowie die Bedingungen der einzelnen Anbieter.",
+      "termsLink": "AGB",
+      "privacyLink": "Datenschutzerklärung",
+      "booking": "Deine Buchung",
+      "supplierTerms": "AGB der Anbieter",
+      "cta": "Bestätigen & ${amount} zahlen",
+      "taxesHotel": "Bei den Steuern handelt es sich um gesetzliche Abgaben an Anbieter (z. B. Hotels). Mehr Details sind in unseren Nutzungsbedingungen zu finden. Die Servicegebühren werden für die Durchführung der Buchung einbehalten und können Gebühren der Anbieter enthalten.",
+      "taxesCar": "Steuern sind Steuerrückerstattungsgebühren, die wir an Reiseanbieter (z. B. Autovermietungen) zahlen und/oder die von uns abgeführt werden. Gebühren können zusätzliche Entgelte umfassen, die von den Reiseanbietern erhoben werden.",
+      "poweredBy": "Powered by",
+      "expediaLogoAlt": "Expedia",
+      "errors": {
+        "priceChanged": "Einige Preise haben sich geändert, seit du angefangen hast. Bitte prüf die neuen Summen.",
+        "unavailable": "Einige Posten sind nicht mehr verfügbar. Bitte prüf sie, bevor du bezahlst.",
+        "missingDetails": "Es fehlen noch Angaben zu den Reisenden.",
+        "generic": "Etwas ist schiefgelaufen. Bitte versuch es noch mal.",
+        "payment": "Deine Zahlung konnte nicht bestätigt werden. Bitte versuch es noch mal.",
+        "signIn": "Melde dich an, um zu bezahlen. Deine Reise und deine Angaben bleiben, wie sie sind."
+      }
+    },
+    "progress": {
+      "title": "Deine Reise wird gebucht",
+      "status": {
+        "authorising": "Deine Zahlung wird bestätigt…",
+        "booking": "Deine Reise wird gebucht…",
+        "awaiting_user": "Wir brauchen kurz deine Entscheidung",
+        "capturing": "Deine Zahlung wird abgeschlossen…",
+        "completed": "Deine Reise ist gebucht",
+        "partially_completed": "Deine Reise ist gebucht, bis auf die unten markierten Posten. Die werden nicht berechnet",
+        "failed": "Wir konnten deine Reise nicht buchen. Die Reservierung auf deiner Karte wurde aufgehoben",
+        "needs_manual_resolution": "Unser Team muss deine Buchung abschließen",
+        "abandoned": "Die Zahlung wurde nicht abgeschlossen"
+      },
+      "eyebrow": {
+        "progress": "Fortschritt",
+        "payment": "Zahlung",
+        "items": "Deine Buchungen"
+      },
+      "doneOf": "${done} von ${total} erledigt",
+      "closeable": "Du kannst diese Seite schließen. Wir schreiben dir eine E-Mail, sobald alles bestätigt ist.",
+      "paymentAuthorised": "Zahlung autorisiert",
+      "held": "${amount} sind auf deiner Karte reserviert, während wir buchen.",
+      "charged": "Berechnet: ${charged} · freigegeben: ${released}",
+      "itemStatus": {
+        "pending": "Wartet",
+        "held": "Reserviert",
+        "booking_started": "Wird gebucht…",
+        "booked": "Gebucht",
+        "awaiting_user": "Braucht deine Entscheidung",
+        "failed": "Nicht gebucht",
+        "cancelled": "Storniert"
+      },
+      "reference": "Referenz ${ref}",
+      "payAtProperty": "${amount} zahlst du vor Ort oder am Mietwagenschalter",
+      "notCharged": "Nicht berechnet: aus der Reservierung auf deiner Karte freigegeben.",
+      "failure": {
+        "soldOut": "${title} war ausverkauft, während wir gebucht haben. Deshalb haben wir angehalten und alles andere storniert.",
+        "declined": "Du hast abgelehnt, als der Preis für ${title} gestiegen ist. Deshalb haben wir alles andere storniert.",
+        "decisionTimeout": "Wir haben keine Antwort zum neuen Preis für ${title} bekommen. Deshalb haben wir alles andere storniert.",
+        "customerData": "Die Airline oder der Anbieter hat die Angaben der Reisenden für ${title} nicht akzeptiert. Deshalb haben wir angehalten und den Rest deiner Buchung rückgängig gemacht. Prüf die Angaben der Reisenden und versuch es noch mal."
+      },
+      "needsTeam": {
+        "title": "Eine deiner Buchungen konnten wir nicht automatisch abschließen",
+        "body": "Bei einem Anbieter ist etwas schiefgelaufen, und wir konnten diese Buchung nicht selbst bestätigen oder rückgängig machen. Unser Team kümmert sich darum. Bis dahin wird deiner Karte nichts weiter berechnet."
+      },
+      "seeDetails": "Buchungsdetails ansehen",
+      "seeBookings": "Meine Buchungen ansehen",
+      "loadFailed": "Wir konnten den Fortschritt deiner Buchung nicht laden.",
+      "retry": "Erneut versuchen"
+    },
+    "decision": {
+      "title": "Der Preis für ${title} ist gestiegen",
+      "deadline": "Du hast bis ${date} Zeit, dich zu entscheiden.",
+      "wasNow": "Vorher ${before}, jetzt ${after}.",
+      "accept": "Neuen Preis annehmen",
+      "cancel": "Buchung stornieren",
+      "cancelNote": "Eine Stornierung macht alles rückgängig, was für diese Reise schon gebucht ist, und gibt die Reservierung auf deiner Karte frei, außer was ein Anbieter nicht storniert."
+    },
+    "topUp": {
+      "title": "Neuen Preis bestätigen",
+      "body": "Der neue Gesamtbetrag liegt ${amount} über der aktuellen Reservierung auf deiner Karte. Bestätige eine zusätzliche Reservierung über diesen Betrag. Berechnet wird weiterhin nur, was wir buchen.",
+      "hold": "${amount} reservieren",
+      "notNow": "Nicht jetzt"
+    },
+    "itemDetail": {
+      "stale": "Wir konnten die neuesten Details nicht laden. Hier ist, was wir haben.",
+      "notFound": "Wir konnten diese Buchung nicht finden.",
+      "back": "Zurück zu deiner Reisebuchung",
+      "title": "Buchungsdetails",
+      "confirmationNumber": "Bestätigungsnummer",
+      "bookingReference": "Buchungsreferenz",
+      "copy": "${value} kopieren",
+      "stay": "Dein Aufenthalt",
+      "checkIn": "Check-in",
+      "checkOut": "Check-out",
+      "guest": "Gast",
+      "rental": "Dein Mietwagen",
+      "pickUp": "Abholung",
+      "dropOff": "Abgabe",
+      "driver": "Fahrer:in",
+      "activity": "Deine Aktivität",
+      "when": "Wann",
+      "meetingPoint": "Treffpunkt",
+      "tickets": "Tickets",
+      "voucher": "Gutschein öffnen",
+      "flights": "Deine Flüge",
+      "passengers": "Passagiere",
+      "transfer": "Dein Transfer",
+      "ticket": "Ticket öffnen"
+    },
+    "bookingsTab": {
+      "status": {
+        "authorising": "Zahlung wird bestätigt",
+        "booking": "Buchung läuft",
+        "awaiting_user": "Braucht deine Entscheidung",
+        "capturing": "Wird abgeschlossen",
+        "completed": "Gebucht",
+        "partially_completed": "Teilweise gebucht",
+        "failed": "Nicht gebucht",
+        "needs_manual_resolution": "Bei unserem Team",
+        "abandoned": "Nicht abgeschlossen"
+      },
+      "countBooked": "$n gebucht",
+      "countInProgress": "$n in Bearbeitung",
+      "countNeedsDecision": "$n zu entscheiden",
+      "countNotBooked": "$n nicht gebucht"
+    },
+    "cancelItem": {
+      "button": "Diese Buchung stornieren",
+      "title": "${title} stornieren?",
+      "body": "Du bekommst ${amount} auf deine Karte zurück.",
+      "changed": "Die Erstattung beträgt jetzt ${amount}. Willst du trotzdem stornieren?",
+      "keep": "Buchung behalten",
+      "confirm": "Ja, stornieren",
+      "nonRefundable": "Diese Buchung kann nicht erstattet werden.",
+      "contactUs": "Kontaktiere uns, um diese Buchung zu stornieren.",
+      "refunded": "Storniert · ${amount} erstattet",
+      "refundPending": "Storniert · Erstattung ist unterwegs",
+      "refundFailed": "Storniert · wir konnten das nicht automatisch erstatten. Unser Team meldet sich bei dir.",
+      "inProgress": "Stornierung läuft. Schau in einer Minute noch mal rein.",
+      "refused": "Wir konnten diese Buchung nicht stornieren. Bitte versuch es noch mal oder kontaktiere uns.",
+      "failed": "Wir konnten Layla nicht erreichen, um diese Buchung zu stornieren. Prüf deine Verbindung und versuch es noch mal."
+    }
   },
   "payment_methods": {
     "title": "Zahlungsmethoden",
